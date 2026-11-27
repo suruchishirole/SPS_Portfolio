@@ -18,12 +18,12 @@ A personal developer portfolio built with React and Tailwind CSS, featuring a da
 
 ## 📂 Project Structure
 <br>
-portfolio-react/
-├── public/              # Static assets (images, icons, resume)
-├── src/                 # React components, pages, and stylesheets
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-├── index.html
-├── package.json
-└── vite.config.js
+<br> portfolio-react/
+<br> ├── public/              # Static assets (images, icons, resume)
+<br> ├── src/                 # React components, pages, and stylesheets
+<br> │   ├── App.jsx
+<br> │   ├── main.jsx
+<br> │   └── index.css
+<br> ├── index.html
+<br> ├── package.json
+<br> └── vite.config.js
