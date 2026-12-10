@@ -65,7 +65,8 @@ export default function Stack() {
             <div className="badge-chip" data-c="emerald">Computer Vision<span className="tooltip">Real-time behavior analysis for Pariksha Nirikshak; object detection &amp; tracking.</span></div>
             <div className="badge-chip" data-c="emerald">Pattern Recognition<span className="tooltip">Cheating-behavior detection logic in Pariksha Nirikshak.</span></div>
             <div className="badge-chip" data-c="emerald">ML Fundamentals<span className="tooltip">Infosys Springboard AI-Primer, 6 certified courses.</span></div>
-            <div className="badge-chip" data-c="emerald">Deep Learning<span className="tooltip">Applied in the real-time object detection &amp; tracking system.</span></div>
+            <div className="badge-chip" data-c="emerald">Vite<span className="tooltip">Applied in the real-time object detection &amp; tracking system.</span></div>
+            <div className="badge-chip" data-c="emerald">Vercel<span className="tooltip">Applied in the real-time object detection &amp; tracking system.</span></div>
             <div className="badge-chip" data-c="emerald">NetBeans IDE<span className="tooltip">Built the ContactHub, Grocery Shop System (NetBeans 8.2 + MySQL).</span></div>
           </div>
         </div>
@@ -74,11 +75,11 @@ export default function Stack() {
           <p className="font-mono text-[0.7rem] text-faint mb-4">CERTIFICATIONS</p>
           <div className="flex flex-wrap gap-3">
             <div className="badge-chip !font-body" data-c="emerald"><i data-lucide="award" className="w-3.5 h-3.5"></i>Generative AI Essentials — TCS iON Career Edge</div>
+            <div className="badge-chip !font-body" data-c="cyan"><i data-lucide="award" className="w-3.5 h-3.5">2026 Aspire Leaders Program - Aspire Institute</i></div>
             <div className="badge-chip !font-body" data-c="emerald"><i data-lucide="award" className="w-3.5 h-3.5"></i>AI-Primer (6 courses) — Infosys Springboard</div>
             <div className="badge-chip !font-body" data-c="violet"><i data-lucide="award" className="w-3.5 h-3.5"></i>Java &amp; MySQL Database — Innovatus Technologies</div>
             <div className="badge-chip !font-body" data-c="cyan"><i data-lucide="award" className="w-3.5 h-3.5"></i>Front End Development — Great Learning Academy</div>
             <div className="badge-chip !font-body" data-c="violet"><i data-lucide="award" className="w-3.5 h-3.5"></i>Full Stack Java &amp; Python — Innovatus Technologies</div>
-            <div className="badge-chip !font-body" data-c="cyan"><i data-lucide="award" className="w-3.5 h-3.5"></i>OOP Concepts in C++ — Great Learning Academy</div>
             <div className="badge-chip !font-body" data-c="emerald"><i data-lucide="award" className="w-3.5 h-3.5"></i>AI, ML &amp; Deep Learning — Innovatus Technologies</div>
           </div>
         </div>

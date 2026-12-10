@@ -105,13 +105,13 @@ export default function Profile()
               </div>
               <div className="relative pl-4">
                 <div className="absolute -left-[4.5px] top-1.1 w-2 h-2 bg-[#0A0E17] border-[1.5px] border-teal-400 rounded-full"></div>
-                <h3 className="text-[13px] font-medium text-gray-200 leading-tight">ServiceNow <span className="font-normal text-gray-400">– Data Science Intern</span></h3>
+                <h3 className="text-[13px] font-medium text-gray-200 leading-tight">Triple One Solutions <span className="font-normal text-gray-400">– Data Science Intern</span></h3>
                 <p className="text-[11px] text-gray-500 mt-0.5 font-mono">Python</p>              
               </div>
               <div className="relative pl-4">
                 <div className="absolute -left-[4.5px] top-1.1 w-2 h-2 bg-[#0A0E17] border-[1.5px] border-teal-400 rounded-full"></div>
-                <h3 className="text-[13px] font-medium text-gray-200 leading-tight">Adobe - Mentorship Program</h3>
-                <p className="text-[11px] text-gray-500 mt-0.5 font-mono">@NorthSouth Foundation(NSF)</p>              
+                <h3 className="text-[13px] font-medium text-gray-200 leading-tight">Developer's Arena <span className="font-normal text-gray-400">– Data Science Intern</span></h3>
+              
               </div>
             </div>
           </div>

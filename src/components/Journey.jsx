@@ -44,10 +44,12 @@ export default function Journey() {
               <p className="text-sm text-[#B7BDD0] mt-1">Innovatus Technologies — hands-on experience in software development and professional engineering practices.</p>
             </div>
             <div className="relative">
-              <div className="node-dot absolute -left-10 top-1.5" style={{borderColor:'#00DF89'}}></div>
+              <div className="node-dot absolute -left-10 top-1.5" style={{borderColor:'#0873c5'}}></div>
               <p className="font-mono text-[0.7rem] text-faint mb-1">OCT 2026 — Dec 2026</p>
               <h3 className="font-display text-lg text-ink flex items-center gap-2">Data Science Intern <span className="status-dot"></span></h3>
-              <p className="text-sm text-[#B7BDD0] mt-1">ServiceNow — hands-on experience, exploratory data analysis.</p>
+              <p className="text-sm text-[#B7BDD0] mt-1">Triple One Solutions — hands-on experience, exploratory data analysis.</p>
+              <p className="text-sm text-[#B7BDD0] mt-1">Developer's Arena — Worked on simple projects & data analysis.</p>
+
             </div>
             <div className="relative">
               <div className="node-dot absolute -left-10 top-1.5" style={{borderColor:'#7928CA'}}></div>
